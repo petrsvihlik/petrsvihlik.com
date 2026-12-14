@@ -1,0 +1,23 @@
+# Thin caller: the logic lives in petrsvihlik/maintenance. For private repos on the Free
+# plan (no auto-merge, no branch protection): merges after CI succeeds.
+# Set .NET Core to the `name:` of the repo's PR build workflow.
+name: Dependabot auto-merge
+
+on:
+  # Runs the default-branch copy of this file; no PR code is checked out.
+  workflow_run: # zizmor: ignore[dangerous-triggers]
+    workflows: [".NET Core"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  auto-merge:
+    uses: petrsvihlik/maintenance/.github/workflows/dependabot-auto-merge.yml@main
+    with:
+      mode: after-ci
+      # post-merge-workflow: deploy.yml
+    secrets: inherit

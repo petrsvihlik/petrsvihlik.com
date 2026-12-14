@@ -17,7 +17,7 @@ jobs:
     - name: Wait for GitHub Pages to propagate
       run: sleep 60
     - name: Audit URLs using Lighthouse
-      uses: treosh/lighthouse-ci-action@v12
+      uses: treosh/lighthouse-ci-action@v13
       with:
         urls: |
           https://petrsvihlik.com/

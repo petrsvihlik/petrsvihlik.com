@@ -1,6 +1,8 @@
 version: 2
 updates:
   # .NET NuGet dependencies (PetrSvihlik.Com.csproj)
+  # Dependabot only installs SDKs newer than its bundled ones when global.json names them.
+  # Without global.json it can't evaluate the project and silently opens no PRs.
   - package-ecosystem: "nuget"
     directory: "/"
     schedule:

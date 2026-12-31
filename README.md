@@ -2,11 +2,11 @@
 
 # petrsvihlik.com
 
-Source code for [petrsvihlik.com](https://petrsvihlik.com) — a static site built with a small bespoke generator on .NET 11 (preview): Markdown ([Markdig](https://github.com/xoofx/markdig)) + YAML front matter ([YamlDotNet](https://github.com/aaubry/YamlDotNet)) rendered through Razor components (`Components/`) via ASP.NET Core's `HtmlRenderer`. No site-generator framework, two NuGet dependencies total.
+Source code for [petrsvihlik.com](https://petrsvihlik.com) — a static site built with a small bespoke generator on .NET 11: Markdown ([Markdig](https://github.com/xoofx/markdig)) + YAML front matter ([YamlDotNet](https://github.com/aaubry/YamlDotNet)) rendered through Razor components (`Components/`) via ASP.NET Core's `HtmlRenderer`. No site-generator framework, two NuGet dependencies total.
 
 ## Prerequisites
 
-- [.NET 11 SDK (preview)](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download)
 
 ## Running locally
 
